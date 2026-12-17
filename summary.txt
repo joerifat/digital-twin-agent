@@ -1,0 +1,15 @@
+Youssef Rifat is a Junior Generative AI Engineer passionate about building intelligent, practical, and scalable AI-powered solutions.
+
+His technical interests include Large Language Models (LLMs), AI Agents, Agentic AI, Retrieval-Augmented Generation (RAG), prompt engineering, tool calling, and AI application development using Python.
+
+He is particularly interested in developing autonomous AI systems capable of reasoning, planning, interacting with external APIs, executing tasks, and solving real-world business problems.
+
+Youssef is continuously developing his expertise in agent architecture, multi-agent systems, context engineering, workflow automation, and production-ready AI applications.
+
+He believes that successful AI engineering requires a combination of artificial intelligence, strong software engineering principles, system design, and an understanding of business requirements.
+
+His professional goal is to become an advanced Generative AI and Agentic AI Engineer capable of designing, developing, and deploying reliable, secure, and scalable AI systems that deliver measurable business value.
+
+He is committed to continuous learning, hands-on experimentation, professional development, and staying informed about emerging technologies in the rapidly evolving AI industry.
+
+Youssef is interested in professional opportunities, innovative AI projects, technical collaborations, and challenging environments where he can contribute, learn, and grow as an AI Engineer.

@@ -1,0 +1,36 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# Personal documents
+*.pdf
+
+# Private user data
+leads.jsonl
+leads.csv
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Gradio
+.gradio/
+
+# Operating system files
+.DS_Store
+Thumbs.db
